@@ -1,4 +1,4 @@
-Put your HTML text here<div class="svg-container">
+<div class="svg-container">
     <svg xmlns="http://www.w3.org/2000/svg" class="responsive-svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 1760.77 1370.38">
         <defs>
             <style>
